@@ -39,3 +39,6 @@ CONFIG_ZMK_IDLE_SLEEP_TIMEOUT=3600000
 
 # Raise BLE transmit power (default 0 dBm) to reduce dropped connections
 CONFIG_BT_CTLR_TX_PWR_PLUS_8=y
+
+# Stop using the 2M PHY; links still drop at strong signal with +8 dBm
+CONFIG_ZMK_BLE_EXPERIMENTAL_CONN=y
