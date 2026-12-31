@@ -36,7 +36,3 @@ CONFIG_ZMK_SLEEP=y
 CONFIG_ZMK_RGB_UNDERGLOW_AUTO_OFF_IDLE=n
 CONFIG_ZMK_IDLE_TIMEOUT=60000
 CONFIG_ZMK_IDLE_SLEEP_TIMEOUT=3600000
-
-# Skip at most 4 connection events when idle (ZMK default 30, macOS uses 22);
-# links to macOS drop while the keyboard is skipping events. Uses more battery.
-CONFIG_BT_PERIPHERAL_PREF_LATENCY=4
